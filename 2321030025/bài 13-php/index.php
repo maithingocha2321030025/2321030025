@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,7 +10,7 @@
     <?php
     include('connect.php');
         session_start();
-        if(!isset($_SESSION['dangNhapThanhCong']) && $_SESSION['dangNhapThanhCong'] == "sucses"){
+        if(!isset($_SESSION['dangNhapThanhCong']) && !$_SESSION['dangNhapThanhCong'] == "sucses"){
             header('location: dangnhap.php');
         }
     ?>
