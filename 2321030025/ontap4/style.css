@@ -1,0 +1,76 @@
+
+/* Cài đặt chung cho trang web */
+body {
+    background-color: #ffb6c9;
+    font-family: Arial;
+    /* khoảng cách bên ngoài */
+    margin: 0; 
+    /* khoảng cách bên trong */
+    padding: 30px;
+}
+
+/* Tiêu đề */
+.tieude {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 35px;
+    /* margin-top	Khoảng cách phía trên
+    margin-bottom	Khoảng cách phía dưới
+    margin-left	Khoảng cách bên trái
+    margin-right	Khoảng cách bên phải */
+}
+
+/* Khung bên ngoài */
+.khung {
+    background-color: #f1f0ff;
+    padding: 30px;
+    /* chiều rộng */
+    width: 85%;
+    margin: auto;
+}
+
+/* Khung chứa nội dung */
+.noidung {
+    background-color: white;
+    padding: 25px;
+    /* bo tròn góc */
+    border-radius: 20px;
+    /* sắp xếp các khối */
+    display: flex;
+    /* khoảng cách giữa các khối */
+    gap: 25px;
+}
+
+/* Hai khu vực nội dung */
+.phan {
+    width: 50%;
+}
+
+/* Tiêu đề từng khu vực */
+.phan h2 {
+    background-color: #e9e5f8;
+    padding: 20px;
+    /* căn chỉnh chữ */
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Danh sách */
+ul {
+/*  list-style: disc;
+Dấu chấm tròn đặc (mặc định). */
+/*  list-style: circle;
+Dấu chấm tròn rỗng. */
+/* list-style: square;
+Dấu hình vuông */
+/* list-style: none;
+Không hiển thị dấu đầu dòng. */
+    list-style: none;
+    padding: 10px;
+}
+
+/* Từng dòng nội dung */
+li {
+    padding: 15px 5px;
+    font-size: 18px;
+}

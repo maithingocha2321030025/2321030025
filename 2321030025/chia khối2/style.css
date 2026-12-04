@@ -1,0 +1,42 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.header {
+    background-color: lightblue;
+    padding: 30px;
+}
+
+.menu {
+    background-color: lightgreen;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.noidung {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.sidebar {
+    background-color: pink;
+    width: 30%;
+    height: 200px;
+    padding-top: 20px;
+}
+
+.content {
+    background-color: lightyellow;
+    width: 70%;
+    height: 200px;
+    padding-top: 20px;
+}
+
+.footer {
+    background-color: lightgray;
+    padding: 25px;
+    margin-top: 10px;
+}
